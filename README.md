@@ -17,28 +17,20 @@
 ## Sobre mim
 
 Sou **Natan Cardeal**, estudante de **Análise e Desenvolvimento de Sistemas
-na Fatec Ribeirão Preto**, com formação técnica pelo **Senac Ribeirão Preto**.
+na Fatec Ribeirão Preto**, com formação técnica pelo **Senac Ribeirão Preto**
+e interesse em **desenvolvimento de software e aplicações de inteligência artificial**.
 
-Tenho interesse em **desenvolvimento de software e aplicações de inteligência
-artificial**. Minha experiência inclui projetos web e interfaces com Flutter e Dart,
-com aprendizado orientado à construção de aplicações úteis.
-
-Meu principal projeto é o **LiteArt**, uma plataforma de estudos que começou
-durante o Ensino Médio e que continuo desenvolvendo na graduação. Também
-desenvolvo o **LiteArt Cost Analytics**, conectando aprendizado de Python,
-análise de cenários e estimativa de custos de IA.
-
-Concluí o **Google Data Analytics Professional Certificate**. Essa formação
-complementa minha base em programação e bancos de dados e contribui para
-a análise dos problemas que encontro nos projetos.
+Desenvolvo o **LiteArt** e o **LiteArt Cost Analytics**, com experiência em
+interfaces web, Flutter e análise de cenários em Python. Concluí o
+**Google Data Analytics Professional Certificate**, complementando minha base
+em programação e dados.
 
 Busco oportunidades de **estágio ou desenvolvimento júnior** para contribuir
-com projetos, aprender em equipe e aprofundar minha experiência na construção
-de software.
+com projetos e aprofundar minha experiência em equipe.
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+## Tecnologias e ferramentas
 
 Estas tecnologias fazem parte dos meus projetos e estudos, com diferentes
 níveis de experiência.
@@ -124,7 +116,7 @@ buscando compreender o código e conferir as sugestões antes de aplicá-las.
 
 ## Projetos de destaque
 
-### 🎓 LiteArt
+### LiteArt
 
 Plataforma de estudos e preparação para vestibulares, iniciada durante
 o **Ensino Médio Técnico no Senac** e atualmente em desenvolvimento como MVP.
@@ -138,7 +130,7 @@ planejada do produto.
 
 [![Planejamento do LiteArt](https://img.shields.io/badge/LiteArt-Planejamento-C65A16?style=for-the-badge&logo=miro&logoColor=white)](https://miro.com/app/board/uXjVH3-xMjs=/?share_link_id=589467137863)
 
-### 📊 LiteArt Cost Analytics
+### LiteArt Cost Analytics
 
 Ferramenta de terminal em **Python** para estimar custos mensais e anuais
 dos feedbacks de IA do LiteArt, com entrada manual ou por CSV, conversão
@@ -158,7 +150,7 @@ e recomendações condicionais para o planejamento dos custos de IA.
 [![Repositório LiteArt Cost Analytics](https://img.shields.io/badge/GitHub-Reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MrNemo31/Calculadora-LiteArt-Cost-Analytics)
 [![Relatório do estudo](https://img.shields.io/badge/Estudo-Relat%C3%B3rio-C65A16?style=for-the-badge)](https://github.com/MrNemo31/Calculadora-LiteArt-Cost-Analytics/blob/main/RELATORIO_ESTUDO.md)
 
-### 🧙 Academy Out — O Senhor dos Anéis
+### Academy Out — O Senhor dos Anéis
 
 Projeto desenvolvido durante o **Academy Out da CCM Tecnologia**, com uma
 interface inspirada no universo de *O Senhor dos Anéis*.
@@ -172,7 +164,7 @@ O repositório abaixo é um **fork do projeto utilizado no Academy Out**.
 
 [![Repositório Academy Out](https://img.shields.io/badge/GitHub-Academy%20Out-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MrNemo31/academy-out-nextjs)
 
-### 🗺️ Mapa Interativo — ProEx 2024
+### Mapa Interativo — ProEx 2024
 
 Meu primeiro projeto de programação, desenvolvido durante o
 **Ensino Médio Técnico no Senac Ribeirão Preto**.
@@ -226,7 +218,7 @@ desenvolvimento júnior e colaboração em projetos.
 ---
 
 <details>
-<summary><strong>📊 Estatísticas do GitHub</strong></summary>
+<summary><strong>Estatísticas do GitHub</strong></summary>
 
 <br>
 
