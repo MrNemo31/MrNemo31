@@ -1,204 +1,223 @@
-<!-- =========================================================
-     Natan Cardeal — GitHub Profile README
-     ========================================================= -->
-
 <div align="center">
 
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,70:24140D,100:C65A16&height=220&section=header&text=Natan%20Cardeal&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Desenvolvimento%20de%20Software%20%7C%20An%C3%A1lise%20de%20Dados&descAlignY=60&descSize=18"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,70:24140D,100:C65A16&height=220&section=header&text=Natan%20Cardeal&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Desenvolvimento%20de%20Software%20%7C%20Intelig%C3%AAncia%20Artificial&descAlignY=60&descSize=18"
     width="100%"
-    alt="Natan Cardeal — Desenvolvimento de Software e Análise de Dados"
+    alt="Natan Cardeal — Desenvolvimento de Software e Inteligência Artificial"
   />
 
-  <a href="https://github.com/MrNemo31">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3000&pause=1000&color=C65A16&center=true&vCenter=true&width=700&lines=Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Direcionando+minha+carreira+para+Dados;Construindo+o+LiteArt;Aprendendo+na+pr%C3%A1tica"
-      width="100%"
-      alt="Estudante de ADS, interessado em dados e desenvolvendo o LiteArt"
-    />
-  </a>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1200&color=C65A16&center=true&vCenter=true&width=800&lines=Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Construindo+o+LiteArt;Explorando+Python+e+aplica%C3%A7%C3%B5es+de+IA;Aprendendo+na+pr%C3%A1tica"
+    width="100%"
+    alt="Estudante de ADS, construindo o LiteArt e explorando Python e aplicações de IA"
+  />
 
 </div>
 
----
+## Sobre mim
 
-## 👋 Sobre mim 👋
+Sou **Natan Cardeal**, estudante de **Análise e Desenvolvimento de Sistemas
+na Fatec Ribeirão Preto**, com formação técnica pelo **Senac Ribeirão Preto**.
 
-Sou **Natan Cardeal**, estudante de **Análise e Desenvolvimento de Sistemas na Fatec Ribeirão Preto**.
+Tenho interesse em **desenvolvimento de software e aplicações de inteligência
+artificial**. Minha experiência inclui projetos web e interfaces com Flutter e Dart,
+com aprendizado orientado à construção de aplicações úteis.
 
-Minha trajetória começou no desenvolvimento de software e hoje estou direcionando minha carreira para a **análise de dados**. Quero unir programação, bancos de dados e análise para compreender problemas e apoiar decisões.
+Meu principal projeto é o **LiteArt**, uma plataforma de estudos que começou
+durante o Ensino Médio e que continuo desenvolvendo na graduação. Também
+desenvolvo o **LiteArt Cost Analytics**, conectando aprendizado de Python,
+análise de cenários e estimativa de custos de IA.
 
-Tenho interesse em **oportunidades de estágio na área de dados**, nas quais eu possa desenvolver meus conhecimentos e contribuir com o que venho aprendendo na graduação e nos projetos.
+Concluí o **Google Data Analytics Professional Certificate**. Essa formação
+complementa minha base em programação e bancos de dados e contribui para
+a análise dos problemas que encontro nos projetos.
 
-Atualmente, desenvolvo o **LiteArt**, uma plataforma de preparação para vestibulares, e continuo praticando desenvolvimento web.
-
-> **Desenvolvimento de Software + Dados + Aprendizado contínuo.**
-
----
-
-## 🛠️ Conhecimentos & Ferramentas
-
-Minha experiência prática apresentada neste perfil está concentrada em **desenvolvimento web**. A área de dados é o direcionamento que estou construindo a partir dessa base.
-
-### Programação
-
-C, C++, Java e JavaScript fazem parte da minha trajetória de estudos.
-
-<p align="left">
-  <img
-    src="https://skillicons.dev/icons?i=c,cpp,java,js"
-    alt="C, C++, Java e JavaScript"
-  />
-</p>
-
-### Desenvolvimento web
-
-HTML e CSS para estrutura e apresentação de páginas; React, Next.js e Tailwind CSS no desenvolvimento de interfaces.
-
-<p align="left">
-  <img
-    src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind"
-    alt="HTML, CSS, React, Next.js e Tailwind CSS"
-  />
-</p>
-
-### Ambientes de desenvolvimento
-
-Node.js como ambiente de execução de JavaScript e parte das ferramentas utilizadas no desenvolvimento web.
-
-<p align="left">
-  <img
-    src="https://skillicons.dev/icons?i=nodejs"
-    alt="Node.js"
-  />
-</p>
-
-### Dados
-
-SQL faz parte dos conhecimentos que estou desenvolvendo, com interesse em bancos de dados e na organização das informações.
-
-<p align="left">
-  <img
-    src="https://img.shields.io/badge/SQL-Em%20aprendizado-C65A16?style=for-the-badge"
-    alt="SQL — em aprendizado"
-  />
-</p>
-
-### Ferramentas
-
-Git, GitHub e Visual Studio Code para versionamento, organização e desenvolvimento dos projetos.
-
-<p align="left">
-  <img
-    src="https://skillicons.dev/icons?i=git,github,vscode"
-    alt="Git, GitHub e Visual Studio Code"
-  />
-</p>
-
-### Apoio ao aprendizado
-
-Utilizo o ChatGPT como ferramenta de apoio aos estudos e à exploração de ideias, buscando compreender e revisar as sugestões antes de aplicá-las.
-
-<p align="left">
-  <img
-    src="https://img.shields.io/badge/ChatGPT-Apoio%20aos%20estudos-111111?style=for-the-badge&logo=openai&logoColor=white"
-    alt="ChatGPT — apoio aos estudos"
-  />
-</p>
+Busco oportunidades de **estágio ou desenvolvimento júnior** para contribuir
+com projetos, aprender em equipe e aprofundar minha experiência na construção
+de software.
 
 ---
 
-##  Projetos
+## 🛠️ Tecnologias e ferramentas
+
+Estas tecnologias fazem parte dos meus projetos e estudos, com diferentes
+níveis de experiência.
+
+### Interfaces web
+
+HTML, CSS, JavaScript, React, Next.js e Tailwind CSS na construção de páginas
+e interfaces. Também tive contato com TypeScript no Academy Out.
+
+<p>
+  <img
+    src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,ts"
+    alt="HTML, CSS, JavaScript, React, Next.js, Tailwind CSS e TypeScript"
+  />
+</p>
+
+### Desenvolvimento multiplataforma
+
+Flutter e Dart no desenvolvimento de interfaces, com atenção à adaptação
+entre dispositivos móveis e desktop.
+
+<p>
+  <img
+    src="https://skillicons.dev/icons?i=flutter,dart"
+    alt="Flutter e Dart"
+  />
+</p>
+
+### Python e análise de dados
+
+Python e Pandas no LiteArt Cost Analytics, com leitura e validação de CSV,
+cálculos, comparação de cenários e exportação de resultados. Plotly para
+visualizações interativas do estudo de caso.
+
+<p>
+  <img
+    src="https://skillicons.dev/icons?i=python"
+    alt="Python"
+  />
+  <img
+    src="https://img.shields.io/badge/Pandas-111111?style=for-the-badge&logo=pandas&logoColor=C65A16"
+    alt="Pandas"
+  />
+  <img
+    src="https://img.shields.io/badge/Plotly-111111?style=for-the-badge&logo=plotly&logoColor=C65A16"
+    alt="Plotly"
+  />
+</p>
+
+### Outros conhecimentos de programação
+
+C, C++ e Java fazem parte da minha trajetória de estudos.
+Também desenvolvo conhecimentos em SQL e utilizo Node.js no contexto
+dos projetos web.
+
+<p>
+  <img
+    src="https://skillicons.dev/icons?i=c,cpp,java,nodejs"
+    alt="C, C++, Java e Node.js"
+  />
+  <img
+    src="https://img.shields.io/badge/SQL-C65A16?style=for-the-badge&logoColor=white"
+    alt="SQL"
+  />
+</p>
+
+### Ferramentas e apoio de IA
+
+Git, GitHub e Visual Studio Code no desenvolvimento; Notion e Miro para
+planejamento e documentação.
+
+Utilizo **ChatGPT e Codex** como apoio aos estudos, à implementação e à revisão,
+buscando compreender o código e conferir as sugestões antes de aplicá-las.
+
+<p>
+  <img
+    src="https://skillicons.dev/icons?i=git,github,vscode,notion"
+    alt="Git, GitHub, Visual Studio Code e Notion"
+  />
+</p>
+
+---
+
+## Projetos de destaque
 
 ### 🎓 LiteArt
 
-Projeto autoral que começou como uma ideia durante o **Ensino Médio** e atualmente está sendo desenvolvido como um **MVP durante minha graduação**.
+Plataforma de estudos e preparação para vestibulares, iniciada durante
+o **Ensino Médio Técnico no Senac** e atualmente em desenvolvimento como MVP.
 
-A proposta é criar uma plataforma digital de preparação para vestibulares, com previsão de utilizar IA para oferecer **feedback personalizado após as respostas dos estudantes**.
+A proposta inclui recursos de estudo e feedback personalizado com
+inteligência artificial. Minha participação envolve definição de requisitos,
+planejamento da arquitetura, prototipação e desenvolvimento de interfaces.
 
-Meu trabalho envolve a definição dos requisitos, a organização da arquitetura, a construção de protótipos e o desenvolvimento da interface.
+**Status:** em desenvolvimento. Os recursos de IA fazem parte da evolução
+planejada do produto.
 
-**Status:** em desenvolvimento. O feedback com IA faz parte da proposta do produto.
+[![Planejamento do LiteArt](https://img.shields.io/badge/LiteArt-Planejamento-C65A16?style=for-the-badge&logo=miro&logoColor=white)](https://miro.com/app/board/uXjVH3-xMjs=/?share_link_id=589467137863)
 
-<p align="center">
-  <a href="https://miro.com/app/board/uXjVH3-xMjs=/?share_link_id=589467137863">
-    <img
-      src="https://img.shields.io/badge/LiteArt-Quadro%20do%20Projeto-C65A16?style=for-the-badge&logo=miro&logoColor=white"
-      alt="Abrir o quadro de planejamento do LiteArt no Miro"
-    />
-  </a>
-</p>
+### 📊 LiteArt Cost Analytics
 
----
+Ferramenta de terminal em **Python** para estimar custos mensais e anuais
+dos feedbacks de IA do LiteArt, com entrada manual ou por CSV, conversão
+cambial e exportação dos resultados.
 
-### 🧙 Academy Out
+Iniciado para estudar Python, o projeto evoluiu para incluir um **estudo
+de caso preparado para o capstone do Google Data Analytics Professional
+Certificate**.
 
-Projeto desenvolvido durante o **Academy Out da CCM**, com uma temática inspirada no universo de *O Senhor dos Anéis*.
+O estudo compara **13 cenários hipotéticos** de usuários, políticas de
+feedback e consumo de tokens, com indicadores, gráficos interativos
+e recomendações condicionais para o planejamento dos custos de IA.
 
-Durante essa experiência, pratiquei desenvolvimento frontend, organização de componentes e construção de uma interface com identidade visual própria.
+**Tecnologias:** Python, Pandas e Plotly.  
+**Status:** MVP v0.1.0 publicado; estudo de caso em revisão final.
 
-**Tecnologias presentes no projeto:** React, Next.js, TypeScript e Tailwind CSS.
+[![Repositório LiteArt Cost Analytics](https://img.shields.io/badge/GitHub-Reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MrNemo31/Calculadora-LiteArt-Cost-Analytics)
+[![Relatório do estudo](https://img.shields.io/badge/Estudo-Relat%C3%B3rio-C65A16?style=for-the-badge)](https://github.com/MrNemo31/Calculadora-LiteArt-Cost-Analytics/blob/main/RELATORIO_ESTUDO.md)
+
+### 🧙 Academy Out — O Senhor dos Anéis
+
+Projeto desenvolvido durante o **Academy Out da CCM Tecnologia**, com uma
+interface inspirada no universo de *O Senhor dos Anéis*.
+
+Durante essa experiência, pratiquei desenvolvimento frontend, organização
+de componentes e construção de uma interface com identidade visual própria.
+
+**Tecnologias:** React, Next.js, TypeScript e Tailwind CSS.
 
 O repositório abaixo é um **fork do projeto utilizado no Academy Out**.
 
-<p align="center">
-  <a href="https://github.com/MrNemo31/academy-out-nextjs">
-    <img
-      src="https://img.shields.io/badge/Reposit%C3%B3rio-Academy%20Out-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="Abrir o repositório Academy Out"
-    />
-  </a>
-</p>
-
----
+[![Repositório Academy Out](https://img.shields.io/badge/GitHub-Academy%20Out-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MrNemo31/academy-out-nextjs)
 
 ### 🗺️ Mapa Interativo — ProEx 2024
 
-Meu primeiro projeto de programação, desenvolvido durante o **Ensino Médio Técnico no Senac Ribeirão Preto** para a **ProEx 2024**.
+Meu primeiro projeto de programação, desenvolvido durante o
+**Ensino Médio Técnico no Senac Ribeirão Preto**.
 
-A proposta era apresentar os locais e horários das apresentações da feira em um mapa interativo.
-
-Foi um dos meus primeiros contatos com desenvolvimento web e marcou o início da minha trajetória na programação.
+A proposta era apresentar os locais e horários das apresentações da
+ProEx 2024 em um mapa interativo. O projeto marcou o início da minha
+experiência com desenvolvimento web.
 
 **Tecnologias:** HTML, CSS e JavaScript.
 
-<p align="center">
-  <a href="https://github.com/MrNemo31/Mapa-ProEx2024">
-    <img
-      src="https://img.shields.io/badge/Reposit%C3%B3rio-Mapa%20ProEx2024-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="Abrir o repositório Mapa ProEx 2024"
-    />
-  </a>
-</p>
+[![Repositório Mapa ProEx](https://img.shields.io/badge/GitHub-Mapa%20ProEx%202024-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MrNemo31/Mapa-ProEx2024)
 
 ---
 
-## 🌱 Direção dos meus estudos
+## O que estou aprofundando
 
-Meu foco é fortalecer a base necessária para trabalhar com análise de dados:
-
-- Aprofundar os conhecimentos em SQL e bancos de dados.
-- Entender como organizar, consultar e interpretar informações.
-- Desenvolver projetos que conectem uma pergunta a uma análise e suas conclusões.
-- Continuar aplicando programação na resolução de problemas.
+- **Flutter e Dart:** interfaces responsivas e aplicações multiplataforma.
+- **Desenvolvimento de aplicações:** integração entre interfaces, APIs
+  e bancos de dados.
+- **Python e IA:** funcionamento de APIs de modelos, consumo de tokens
+  e estimativa de custos.
+- **Qualidade de software:** organização do código, testes, segurança
+  e documentação.
+- **Colaboração:** Git, revisão de código e desenvolvimento em equipe.
 
 ---
 
-## 🌐 Onde me encontrar
+## Contato
+
+Estou aberto a conversar sobre oportunidades de estágio,
+desenvolvimento júnior e colaboração em projetos.
 
 <div align="center">
 
   <a href="https://www.linkedin.com/in/natan-fernando/">
     <img
-      src="https://img.shields.io/badge/LinkedIn-Natan%20Cardeal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+      src="https://img.shields.io/badge/LinkedIn-Natan%20Cardeal-C65A16?style=for-the-badge&logo=linkedin&logoColor=white"
       alt="LinkedIn de Natan Cardeal"
     />
   </a>
 
-  <a href="https://www.instagram.com/natan_cardeal/">
+  <a href="mailto:natancardeal1506@gmail.com">
     <img
-      src="https://img.shields.io/badge/Instagram-@natan__cardeal-E4405F?style=for-the-badge&logo=instagram&logoColor=white"
-      alt="Instagram de Natan Cardeal — @natan_cardeal"
+      src="https://img.shields.io/badge/E--mail-Contato-24140D?style=for-the-badge&logo=gmail&logoColor=white"
+      alt="Enviar e-mail para Natan Cardeal"
     />
   </a>
 
@@ -212,8 +231,19 @@ Meu foco é fortalecer a base necessária para trabalhar com análise de dados:
 <br>
 
 <div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=MrNemo31&show_icons=true&theme=dark&hide_border=true&title_color=C65A16&icon_color=C65A16" alt="Estatísticas do GitHub de MrNemo31" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrNemo31&layout=compact&theme=dark&hide_border=true&title_color=C65A16" alt="Linguagens utilizadas nos repositórios" />
+
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api?username=MrNemo31&show_icons=true&theme=dark&hide_border=true&title_color=C65A16&icon_color=C65A16&bg_color=111111"
+    alt="Estatísticas do GitHub de MrNemo31"
+  />
+
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrNemo31&layout=compact&theme=dark&hide_border=true&title_color=C65A16&bg_color=111111"
+    alt="Distribuição de linguagens nos repositórios públicos"
+  />
+
 </div>
 
 </details>
